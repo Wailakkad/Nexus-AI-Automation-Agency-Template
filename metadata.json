@@ -1,0 +1,6 @@
+{
+  "name": "Nexus AI Automation Agency Template",
+  "description": "An ultra-premium B2B enterprise marketplace template, with 14 pages, highly polished dark aesthetics, interactive pricing calculators, and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
